@@ -86,8 +86,7 @@ export default function ProductListing() {
     <section>
       <h1 className="font-serif text-4xl sm:text-5xl">The Sneaker Edit</h1>
       <p className="mt-2 max-w-xl text-ink/70">
-        Considered silhouettes, quiet details. Find the pair that fits your
-        stride.
+        Find your fit. Define your style.
       </p>
 
       {status === 'success' && (
