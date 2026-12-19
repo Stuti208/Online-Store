@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "DM Sans", sans-serif;
+  --color-ivory: #f3e9dc;
+  --color-sand: #e6d5b8;
+  --color-ink: #1c1b19;
+  --color-gold: #b08d57;
+  --color-gold-dark: #8a6a35;
+}
+
+@layer base {
+  body {
+    @apply bg-ivory font-sans text-ink;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold-dark);
+    outline-offset: 2px;
+  }
+}

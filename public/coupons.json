@@ -1,0 +1,101 @@
+[
+  {
+    "code": "STEP100",
+    "title": "₹100 off",
+    "description": "A little something towards your next pair.",
+    "type": "flat",
+    "value": 100,
+    "minOrder": 999,
+    "expiresAt": "2027-03-31",
+    "terms": [
+      "Valid on orders of ₹999 and above, after product discounts.",
+      "Only one coupon can be applied per order."
+    ]
+  },
+  {
+    "code": "WELCOME200",
+    "title": "Flat ₹200 off",
+    "description": "Welcome to Solé. Enjoy ₹200 off your order.",
+    "type": "flat",
+    "value": 200,
+    "minOrder": 1499,
+    "expiresAt": "2027-03-31",
+    "terms": [
+      "Valid on orders of ₹1,499 and above, after product discounts.",
+      "Only one coupon can be applied per order."
+    ]
+  },
+  {
+    "code": "SOLE15",
+    "title": "15% off, up to ₹300",
+    "description": "Take 15% off your order, with the saving capped at ₹300.",
+    "type": "percent",
+    "value": 15,
+    "maxDiscount": 300,
+    "minOrder": 1999,
+    "expiresAt": "2027-06-30",
+    "terms": [
+      "Valid on orders of ₹1,999 and above, after product discounts.",
+      "Maximum discount ₹300.",
+      "Only one coupon can be applied per order."
+    ]
+  },
+  {
+    "code": "CLASSIC10",
+    "title": "10% off, up to ₹500",
+    "description": "10% off your order, with the saving capped at ₹500.",
+    "type": "percent",
+    "value": 10,
+    "maxDiscount": 500,
+    "minOrder": 3999,
+    "expiresAt": "2027-03-31",
+    "terms": [
+      "Valid on orders of ₹3,999 and above, after product discounts.",
+      "Maximum discount ₹500.",
+      "Only one coupon can be applied per order."
+    ]
+  },
+  {
+    "code": "FLAT500",
+    "title": "Flat ₹500 off",
+    "description": "A bigger saving for a bigger bag.",
+    "type": "flat",
+    "value": 500,
+    "minOrder": 5999,
+    "expiresAt": "2027-02-28",
+    "terms": [
+      "Valid on orders of ₹5,999 and above, after product discounts.",
+      "Only one coupon can be applied per order."
+    ]
+  },
+  {
+    "code": "LUXE20",
+    "title": "20% off, up to ₹1,500",
+    "description": "Our biggest saving, for premium bags.",
+    "type": "percent",
+    "value": 20,
+    "maxDiscount": 1500,
+    "minOrder": 9999,
+    "expiresAt": "2027-06-30",
+    "terms": [
+      "Valid on orders of ₹9,999 and above, after product discounts.",
+      "Maximum discount ₹1,500.",
+      "Only one coupon can be applied per order."
+    ]
+  },
+  {
+    "code": "FESTIVE25",
+    "title": "25% off, up to ₹750",
+    "description": "A festive season offer.",
+    "type": "percent",
+    "value": 25,
+    "maxDiscount": 750,
+    "minOrder": 2999,
+    "expiresAt": "2026-11-30",
+    "terms": [
+      "Valid on orders of ₹2,999 and above, after product discounts.",
+      "Maximum discount ₹750.",
+      "Only one coupon can be applied per order."
+    ]
+  }
+]
