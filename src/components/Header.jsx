@@ -5,7 +5,7 @@ export default function Header() {
   const { itemCount } = useBag();
 
   return (
-    <header className="sticky top-0 z-10 bg-ink text-ivory">
+    <header className="sticky top-0 z-10 bg-ink text-ivory print:hidden">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4">
         <Link to="/" className="font-serif text-3xl tracking-tight">
           Solé

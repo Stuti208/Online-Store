@@ -36,7 +36,7 @@ const isValidCoupon = (coupon) =>
   (coupon.maxDiscount === undefined || Number.isFinite(coupon.maxDiscount)) &&
   !Number.isNaN(Date.parse(coupon.expiresAt));
 
-  
+
 function dropInvalidCoupon(state) {
   const { coupon, items } = state;
 
@@ -147,6 +147,8 @@ function bagReducer(state, action) {
       return dropInvalidCoupon({ ...state, coupon: action.coupon, notice: "" });
     case "REMOVE_COUPON":
       return { ...state, coupon: null, notice: "" };
+    case "CLEAR_BAG":
+      return EMPTY_BAG;
     default:
       return state;
   }
@@ -172,6 +174,7 @@ export function BagProvider({ children }) {
       changeSize: (line, size) => dispatch({ type: "CHANGE_SIZE", line, size }),
       applyCoupon: (newCoupon) => dispatch({ type: "APPLY_COUPON", coupon: newCoupon }),
       removeCoupon: () => dispatch({ type: "REMOVE_COUPON" }),
+      clearBag: () => dispatch({ type: "CLEAR_BAG" }),
     }),
     []
   );

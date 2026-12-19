@@ -68,7 +68,7 @@ export default function Bag() {
             )}
           </div>
 
-          <PriceBreakdown />
+          <PriceBreakdown totals={totals} couponCode={coupon?.code}/>
 
           {totals.deliveryFee > 0 && (
             <p className="text-sm">

@@ -1,4 +1,3 @@
-import { useBag } from "../context/BagContext";
 import { formatINR } from "../utils/pricing";
 
 function Row({ label, value, className = "" }) {
@@ -10,9 +9,7 @@ function Row({ label, value, className = "" }) {
   );
 }
 
-export default function PriceBreakdown() {
-  const { coupon, totals } = useBag();
-
+export default function PriceBreakdown({ totals, couponCode }) {
   return (
     <section className="rounded-lg border border-ink/10 p-5">
       <h2 className="font-serif text-xl">Price details</h2>
@@ -20,9 +17,9 @@ export default function PriceBreakdown() {
       <dl className="mt-4 space-y-2 text-sm">
         <Row label="Total MRP" value={formatINR(totals.totalMrp)} />
         <Row label="Discount on MRP" value={`− ${formatINR(totals.productDiscount)}`} />
-        {coupon && (
+        {couponCode && (
           <Row
-            label={`Coupon (${coupon.code})`}
+            label={`Coupon (${couponCode})`}
             value={`− ${formatINR(totals.couponDiscount)}`}
           />
         )}
